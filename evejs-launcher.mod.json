@@ -2,7 +2,7 @@
   "schemaVersion": 3,
   "id": "evejs-localtime-zone-patch",
   "displayName": "EveJS Localtime zone Patch",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "description": "The Neocom clock shows each player's computer time and follows their local timezone and daylight saving settings. Server time stays unchanged. No menu or configuration.",
   "kind": "loader",
   "supportedBackends": [
@@ -20,7 +20,8 @@
       "261108.1",
       "261115.2",
       "261125.3",
-      "261126.2"
+      "261126.2",
+      "261130.2"
     ]
   },
   "updates": {

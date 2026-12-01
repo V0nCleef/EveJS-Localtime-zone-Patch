@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.1.6 candidate - 2026-12-01
+
+- Admit the exact stock EveJS 261130.2 handshake after upstream removed
+  synchronous account-flush bookkeeping. Changed or unreviewed source is still
+  rejected; all earlier version and source admissions are retained.
+- Preserve the full upstream login expression and expanded staff-health payload.
+- Keep the client-local clock reader, timezone/DST calculations and UI behavior
+  unchanged. Only diagnostic version labels change in the client.
+- This candidate is held locally. Pinned GridCheck and actual-client acceptance
+  remain pending; no new platform or Docker support is declared.
+
 ## 0.1.5 - 2026-11-26
 
 - Declare reviewed Native compatibility with EveJS 261125.3 and 261126.2,

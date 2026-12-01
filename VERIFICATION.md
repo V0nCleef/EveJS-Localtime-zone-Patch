@@ -1,7 +1,11 @@
-# Verification - 0.1.5
+# Verification - 0.1.6 held candidate
 
-Targets: EveJS 261125.3 and 261126.2 Native, Windows client build 3724492.
-The 261115.2/build-3396210 stack is retained as a regression control.
+Current target: stock EveJS 261130.2 Native, Windows client build 3724492.
+Focused stock checks and the exact client-bytecode offline controls pass.
+Pinned GridCheck admission, coordinated actual-client acceptance and the broader
+final-candidate regression pass remain pending. See COMPATIBILITY-261130.2.md.
+The sections below describe the retained harness and prior regression scope;
+they do not declare a new GridCheck, gameplay or platform pass for this candidate.
 
 ## Server and delivery
 

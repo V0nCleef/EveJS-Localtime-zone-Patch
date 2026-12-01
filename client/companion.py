@@ -104,7 +104,7 @@ class _LocalClockPatch(object):
                 pending.extend(list(getattr(widget, 'children', ())))
         except Exception:
             pass
-        self.diagnostic('READY:0.1.5')
+        self.diagnostic('READY:0.1.6')
 
     def start(self):
         try:
