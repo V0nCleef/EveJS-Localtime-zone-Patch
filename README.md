@@ -5,12 +5,12 @@ timezone. Summer/winter time follows the operating system's daylight saving
 settings. The date tooltip also shows the local date, time and UTC offset.
 No menu, settings or timezone configuration are required.
 
-Version 0.1.6 is an unpublished compatibility candidate for stock EveJS 261130.2
+Version 0.1.6 is an unpublished compatibility candidate for EveJS 261130.2
 Native with the build-3724492 Windows client. It admits the exact reviewed
 handshake after upstream account-save bookkeeping changed. Clock behavior and
 all earlier version/source admissions are retained.
-Focused stock Native and exact client-bytecode offline checks pass. The newly
-pinned GridCheck variant, rendered-client/network acceptance and Linux runtime
+Native headless integration, the exact pinned GridCheck variant and client
+bytecode offline checks pass. Rendered-client acceptance and Linux runtime
 qualification remain pending. See COMPATIBILITY-261130.2.md for the evidence
 and limits. Do not treat this held candidate as a published update.
 The listed server versions are advisory: a newer

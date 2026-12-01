@@ -1,11 +1,9 @@
 # Verification - 0.1.6 held candidate
 
-Current target: stock EveJS 261130.2 Native, Windows client build 3724492.
-Focused stock checks and the exact client-bytecode offline controls pass.
-Pinned GridCheck admission, coordinated actual-client acceptance and the broader
-final-candidate regression pass remain pending. See COMPATIBILITY-261130.2.md.
-The sections below describe the retained harness and prior regression scope;
-they do not declare a new GridCheck, gameplay or platform pass for this candidate.
+Current target: EveJS 261130.2 Native, Windows client build 3724492.
+Stock and pinned GridCheck source checks, isolated headless integration and
+exact client-bytecode offline controls pass. Rendered actual-client acceptance
+remains pending. See COMPATIBILITY-261130.2.md for exact hashes and boundaries.
 
 ## Server and delivery
 
@@ -22,7 +20,15 @@ orders preserve the native expression and shared-provider receipt. These are
 delivery-helper checks, not gameplay qualification of the other mods. Four
 processes with different server timezones emit identical Localtime payloads.
 The exact optional GridCheck client-agent v1 instrumentation is admitted and
-reverts byte-exactly. No database or account writes or service starts occur.
+reverts byte-exactly. These in-memory fixtures do not write databases or accounts.
+
+Separately, a private Node 26.13.1 Windows server seeds a fresh synthetic world
+from verified copied static inputs. GridCheck login/undock meets all three
+expectations. Five real localhost TCP logins preserve native Placebo and SSO,
+deliver the exact candidate Python source, and cover three reconnects while a
+second connection stays open. This probe inspects rather than executes the
+delivered Python. The private server shuts down and releases its port block.
+The undock comparison uses GridCheck's simulated client view.
 
 ## Client ABI and time
 
@@ -48,7 +54,8 @@ Packaging checks reject changed/extra members, duplicate JSON fields, mismatched
 tags and incomplete update metadata. The production Launcher update/import
 checks run in disposable local roots, preserving unrelated fixture files.
 
-No rendered 3724492 client, real network/game integration or Linux/Proton runtime
-pass is claimed. Docker remains outside the declared Native backend. Private
+No rendered 3724492 client, remote-host network or Linux/Proton runtime pass is
+claimed. Real profile isolation and hovered UI acceptance are pending. Docker
+remains outside the declared Native backend. Private
 client bytecode, interpreters, fixture data, local paths and test receipts are
 excluded from public source and release assets.

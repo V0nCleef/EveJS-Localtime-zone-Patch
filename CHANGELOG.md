@@ -6,10 +6,12 @@
   synchronous account-flush bookkeeping. Changed or unreviewed source is still
   rejected; all earlier version and source admissions are retained.
 - Preserve the full upstream login expression and expanded staff-health payload.
+- Admit only the exact reviewed 261130.2 plus pinned GridCheck client-agent v1
+  source. Verify isolated login/undock, TCP delivery and reconnect controls.
 - Keep the client-local clock reader, timezone/DST calculations and UI behavior
   unchanged. Only diagnostic version labels change in the client.
-- This candidate is held locally. Pinned GridCheck and actual-client acceptance
-  remain pending; no new platform or Docker support is declared.
+- This candidate is held locally. Rendered actual-client acceptance remains
+  pending; no new platform or Docker support is declared.
 
 ## 0.1.5 - 2026-11-26
 
