@@ -1,9 +1,11 @@
-# Verification - 0.1.6 held candidate
+# Verification - 0.1.7
 
-Current target: EveJS 261130.2 Native, Windows client build 3724492.
-Stock and pinned GridCheck source checks, isolated headless integration and
-exact client-bytecode offline controls pass. Rendered actual-client acceptance
-remains pending. See COMPATIBILITY-261130.2.md for exact hashes and boundaries.
+Current target: Classic EveJS 261223.2 Native, Windows client build 3724492.
+The exact native handshake retains the reviewed 261130.2 hash. Qualification
+uses in-memory native fixtures and exact client bytecode with UI/service
+doubles. No 261223.2 server, socket, world or visible client is started.
+See COMPATIBILITY-261223.2.md for this target's boundaries. The isolated runtime
+results described below belong to the previous 261130.2 qualification.
 
 ## Server and delivery
 

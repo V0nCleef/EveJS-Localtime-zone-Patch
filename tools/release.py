@@ -23,6 +23,7 @@ PUBLIC_FILES = (
     "COMPATIBILITY-261115.2.md",
     "COMPATIBILITY-261126.2.md",
     "COMPATIBILITY-261130.2.md",
+    "COMPATIBILITY-261223.2.md",
     "evejs-launcher.mod.json", "lib/delivery.js", "loader.js", "README.md", "VERIFICATION.md",
 )
 

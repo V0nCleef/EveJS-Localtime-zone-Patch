@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.1.7
+
+- Declare Classic EveJS 261223.2 Native compatibility for client build 3724492.
+  Its exact handshake is already accepted by 0.1.6. Source guards, clock logic
+  and all earlier version declarations are retained.
+- Update diagnostic version labels only. Check the upstream codec's new large
+  integer encoding without changing native authentication or packet bytes.
+- Offline qualification only. No new platform/backend
+  support or 261223.1 qualification is declared.
+
 ## 0.1.6 candidate - 2026-12-01
 
 - Admit the exact stock EveJS 261130.2 handshake after upstream removed
